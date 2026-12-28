@@ -21,8 +21,8 @@ Phase 1, Week 1: Python for AI builders.
 - [x] Python basics (variables, strings, lists, dicts, loops, functions)
 - [x] Classes, comprehensions, `try`/`except`, `*args` and `**kwargs`
 - [x] NumPy (cheat sheet and quizzes)
-- [ ] pandas (cheat sheet done, quiz next)
-- [ ] Typing, dataclasses and Pydantic
+- [x] pandas (cheat sheet and quizzes)
+- [ ] Typing, dataclasses and Pydantic (cheat sheet done, quiz next)
 - [ ] Async Python
 
 ## Notes
@@ -30,6 +30,7 @@ Phase 1, Week 1: Python for AI builders.
 - [Python basics](notes/python-basics.md)
 - [NumPy](notes/numpy.md)
 - [pandas](notes/pandas.md)
+- [Typing, dataclasses and Pydantic](notes/typing-dataclasses-pydantic.md)
 
 ## Daily log
 
